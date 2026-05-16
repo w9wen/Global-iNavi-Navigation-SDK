@@ -11,7 +11,6 @@ let package = Package(
             name: "iNaviNavigationSDK",
             targets: ["iNaviNavigationSDK",
                       "MapLibre",
-                      "NaviSDKCore",
                       "NaviSDKIOS",
                       "NaviSDKMMC",
                       "NaviSDKRoute"]
